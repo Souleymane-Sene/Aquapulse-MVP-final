@@ -1,0 +1,11 @@
+CustomerID,Month,MonthlyConsumption,BilledConsumption,Zone
+CUST_1,2024-01,15,14,Zone_A
+CUST_2,2024-01,20,18,Zone_A
+CUST_3,2024-01,0,0,Zone_B
+CUST_4,2024-01,12,12,Zone_B
+CUST_5,2024-01,25,20,Zone_C
+CUST_1,2024-02,16,15,Zone_A
+CUST_2,2024-02,18,17,Zone_A
+CUST_3,2024-02,1,1,Zone_B
+CUST_4,2024-02,13,12,Zone_B
+CUST_5,2024-02,24,22,Zone_C
